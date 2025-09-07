@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+
+    <!-- CSS link -->
+    <link rel="stylesheet" href="home.css">
+
+    <!-- Boxicons CDN -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header section starts -->
+    <div class="hamburger" onclick="toggleSidebar()">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <div class="sidebar" id="sidebar"><br>
+        <h2>SOIL SHARE</h2>
+        <ul>
+            <li><a href="soil.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="listing.html">Land Listing</a></li>
+             <li><a href="terms.html">Terms & Condition</a></li>
+            <li><a href="feedback.html">Help & Support / Feedback</a></li> 
+            <li><a href="login.html">login/Sign up</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1><center>WELCOME to</center></h1>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+    </script>
+    <!-- Header section ends -->
+
+    <section class="hero-image">
+        <img src="header.jpg" alt="Green farmland at sunrise">
+    </section>
+    <!-- listings section starts  -->
+
+
+    <section class="home-listings">
+        <h1 class="heading-title"> Available Lands Across India </h1>
+
+        <div class="box-container">
+            <div class="box">
+                <div class="image"><img src="andhra.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Andhra Pradesh</h3>
+                    <p>Ideal for rice, tobacco, and cotton farming.</p><br><a href="andhra.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="arunachal.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Arunachal Pradesh</h3>
+                    <p>Hilly terrain suitable for horticulture and spices.</p><br><a href="arunachal.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="assam.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Assam</h3>
+                    <p>Tea plantations and rice farming regions.</p><br><a href="assam.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="bihar.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Bihar</h3>
+                    <p>Alluvial soil perfect for paddy and maize.</p><br><a href="bihar.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="chhattisgarh.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Chhattisgarh</h3>
+                    <p>Rich in rice cultivation and minor forest produce.</p><br><a href="chhattisgarh.html"
+                        class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="goa.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Goa</h3>
+                    <p>Coconut and spice plantations near coast.</p><br><a href="goa.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="gujarat.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Gujarat</h3>
+                    <p>Known for cotton and groundnut production.</p><br><a href="gujarat.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="haryana.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Haryana</h3>
+                    <p>High productivity in wheat and mustard crops.</p><br><a href="haryana.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="himachal.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Himachal Pradesh</h3>
+                    <p>Apple orchards and cold-weather crops.</p><br><a href="himachal.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="jharkhand.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Jharkhand</h3>
+                    <p>Forested areas for pulses, paddy, and oilseeds.</p><br><a href="jharkhand.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="karnataka.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Karnataka</h3>
+                    <p>Sugarcane and cotton fields dominate.</p><br><a href="karnataka.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="kerala.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Kerala</h3>
+                    <p>Spice and coconut plantations with irrigation.</p><br><a href="kerala.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="mp.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Madhya Pradesh</h3>
+                    <p>Wheat and soyabean heartland of India.</p><br><a href="mp.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="maharashtra.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Maharashtra</h3>
+                    <p>Good for pulses, cotton, and horticulture.</p><br><a href="maharashtra.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="manipur.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Manipur</h3>
+                    <p>Rice, maize, and pineapple cultivation lands.</p><br><a href="manipur.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="meghalaya.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Meghalaya</h3>
+                    <p>Terrace farming of turmeric and fruits.</p><br><a href="meghalaya.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="mizoram.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Mizoram</h3>
+                    <p>Ginger, banana and pineapple lands.</p><br><a href="mizoram.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="nagaland.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Nagaland</h3>
+                    <p>Shifting cultivation areas for pulses and maize.</p><br><a href="nagaland.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="odisha.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Odisha</h3>
+                    <p>Paddy, oilseeds, and horticulture land.</p><br><a href="odisha.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="punjab.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Punjab</h3>
+                    <p>Highly fertile for wheat and rice cultivation.</p><br><a href="punjab.html" class="btn">View
+                        Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="rajasthan.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Rajasthan</h3>
+                    <p>Drought-resistant crops: Bajra and gram.</p><br><a href="rajasthan.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="sikkim.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Sikkim</h3>
+                    <p>First organic state, known for cardamom.</p><br><a href="sikkim.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="tamilnadu.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Tamil Nadu</h3>
+                    <p>Rice, sugarcane and banana farming.</p><br><a href="tamilnadu.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="telangana.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Telangana</h3>
+                    <p>Cotton and chilli-producing belt.</p><br><a href="telangana.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="tripura.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Tripura</h3>
+                    <p>Fertile soil for pineapple and rice.</p><br><a href="tripura.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="up.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Uttar Pradesh</h3>
+                    <p>Ganga plain: rich in cereals and sugarcane.</p><br><a href="up.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="uttarakhand.jpg" alt=""></div>
+                <div class="content">
+                    <h3>Uttarakhand</h3>
+                    <p>Terraced farms with rice and wheat.</p><br><a href="uttarakhand.html" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image"><img src="bengal.jpg" alt=""></div>
+                <div class="content">
+                    <h3>West Bengal</h3>
+                    <p>Rice, jute and vegetable belts.</p><br><a href="westbengal.html" class="btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer section starts  -->
+
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="listing.html">Land Listings</a>
+                <a href="terms.html">Terms & Condition</a>
+                <a href="feedback.html">Help & Support / Feedback</a>
+                <a href="login.html">Login/Sign up</a>
+            </div>
+
+            <div class="box">
+                <h3>Contact Info</h3>
+                <a href="#">+91-8603159001</a>
+                <a href="#">+91-7070775107</a>
+                <a href="#">info@soilshare.com</a>
+                <a href="#">Gachhibowli Hyderabad, India - 500032</a>
+            </div>
+
+            <div class="box">
+                <h3>Follow Us</h3>
+                <a href="https://www.facebook.com/profile.php?id=61553139367213&mibextid=ZbWKwL">Facebook</a>
+                <a href="https://x.com/shadab21x?t=lvg0aIelRhMESkyKxYetDg&s=09">Twitter</a>
+                <a href="https://www.snapchat.com/add/hasham_skh?share_id=ylnoVHIZBK0&locale=en-US">Snapchat</a>
+                <a href="https://discord.gg/KVFAMkGw">Discord</a>
+            </div>
+        </div>
+
+        <div class="credit">Created by <span>Soil Share Team</span> | All rights reserved!</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
